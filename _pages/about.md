@@ -7,7 +7,23 @@ redirect_from:
   - /about.html
 ---
 
-<font size=3>
+<style>
+/* Intro: research video (YouTube Short, 9:16).
+   Small screens: plain blocks, bio first, then the video centered below it.
+   From 769px up: two columns, bio on the left and the video at the top right. */
+.intro-video { width: 200px; margin: 4px auto 28px; }
+.intro-video-frame { aspect-ratio: 9 / 16; border-radius: 10px; overflow: hidden; background: #0d1015; box-shadow: 0 4px 14px rgba(0,0,0,.16); }
+.intro-video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.intro-video-cap { margin-top: 10px; font-size: 13px; line-height: 1.45; color: #5b6166; text-align: center; }
+@media (min-width: 769px) {
+  .intro { display: grid; grid-template-columns: minmax(0, 1fr) 200px; column-gap: 36px; align-items: start; }
+  .intro-video { width: auto; margin: 6px 0 20px; }
+  .intro-video-cap { text-align: left; }
+}
+</style>
+<div class="intro">
+<div class="intro-text">
+<p><font size=3>
 I am a Professor of <a href ="https://ece.snu.ac.kr/en" target="_blank">ECE</a> at <a href ="https://en.snu.ac.kr" target="_blank">Seoul National University</a>. I completed my Ph.D. in <a href ="https://eecs.berkeley.edu/" target="_blank">EECS</a> at <a href ="https://berkeley.edu/" target="_blank">UC Berkeley</a> in 2015 (advisor: Prof. <a href ="https://people.eecs.berkeley.edu/~tomlin/" target="_blank">Claire Tomlin</a>). I was  a postdoctoral associate in the <a href ="https://lids.mit.edu/" target="_blank">Laboratory for Information and Decision Systems</a> at <a href ="https://web.mit.edu/" target="_blank">Massachusetts Institute of Technology</a> from
 2015 to 2016 (advisor: Prof. <a href ="https://asu.mit.edu/" target="_blank">Asu Ozdaglar</a>). Before joining SNU, I was an Assistant Professor of <a href ="https://minghsiehece.usc.edu/" target="_blank">EE</a> at <a href ="https://usc.edu/" target="_blank">University of Southern California</a> from 2016 to 2018.  
 My research focus is on decision-making under uncertainty, optimization for ML, and reinforcement learning, with application to safe  autonomy and physical AI. I am particularly interested in the interplay between learning and decision systems under uncertainty. 
@@ -18,7 +34,19 @@ I received the 2015 Eli Jury Award and was a finalist for the Best Student Paper
 <br>   
 Erdös number: 3 (S. Shankar Sastry - Béla Bollobás - Paul Erdös)
 <br>  
-</font>
+</font></p>
+</div>
+<div class="intro-video">
+<div class="intro-video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/yasv8R7T3u4?rel=0" width="315" height="560" title="Nobody tells this robot how heavy its payload is - PICR (Physics-Informed Causal Reasoning)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<div class="intro-video-cap">
+Research video: <a href="https://arxiv.org/abs/2611.19251" target="_blank">PICR</a> (physics-informed causal reasoning)<br>
+<a href="https://www.youtube.com/@learningndecision" target="_blank">More videos on YouTube</a>
+</div>
+</div>
+</div>
+
 <style>
 .pubs { list-style: none; margin: .4em 0 .5em 0; padding: 0; font-size: medium; }
 .pubs li.pub { display: flex; align-items: flex-start; margin: 0 0 .75em 0; line-height: 1.45; }
