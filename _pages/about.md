@@ -42,6 +42,7 @@ Erdös number: 3 (S. Shankar Sastry - Béla Bollobás - Paul Erdös)
 </div>
 <div class="intro-video-cap">
 Research video: <a href="https://arxiv.org/abs/2611.19251" target="_blank">PICR</a> (physics-informed causal reasoning)<br>
+<a href="https://www.youtube.com/watch?v=LeHSppWtOWE" target="_blank">Full video (16 min)</a><br>
 <a href="https://www.youtube.com/@learningndecision" target="_blank">More videos on YouTube</a>
 </div>
 </div>
@@ -86,7 +87,7 @@ Research video: <a href="https://arxiv.org/abs/2611.19251" target="_blank">PICR<
 <li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
   <a href="https://proceedings.mlr.press/v306/park26e.html" target="_blank"><b>Sharpness-aware minimization can hallucinate minimizers</b></a><br>
   Chanwoong Park, Uijeong Jang, Ernest K. Ryu, and Insoon Yang<br>
-  <i>International Conference on Machine Learning (ICML)</i>, 2026.
+  <i>International Conference on Machine Learning (ICML)</i>, 2026. [<a href="https://www.youtube.com/watch?v=PooKKzACE54" target="_blank">Video</a>]
 </div></li>
 
 <li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
