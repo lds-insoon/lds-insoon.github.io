@@ -69,17 +69,35 @@ Research video: <a href="https://arxiv.org/abs/2611.19251" target="_blank">PICR<
 </div>
 <div id="pub-list" data-filter="all">
 
+<div class="pub-year" id="pub-2027">
+<h3 class="pub-year-h">2027</h3>
+<ul class="pubs">
+<li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
+  <b>Covering behaviors, not latents: D-optimal curricula for zero-shot reinforcement learning</b><br>
+  Giho Kim, and Insoon Yang<br>
+  <i>International Conference on Learning Representations (ICLR)</i>, 2027.
+</div></li>
+
+<li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
+  <b>Preconditioned sharpness-aware minimization can exploit large perturbation radii</b><br>
+  Chanwoong Park, and Insoon Yang<br>
+  <i>International Conference on Learning Representations (ICLR)</i>, 2027.
+</div></li>
+
+</ul>
+</div>
+
 <div class="pub-year" id="pub-2026">
 <h3 class="pub-year-h">2026</h3>
 <ul class="pubs">
 <li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
-  <b>Distributionally robust domain randomization with learned risk-sensitive dynamics samplers</b><br>
+  <a href="https://openreview.net/forum?id=i1x7979VN8" target="_blank"><b>Distributionally robust domain randomization with learned risk-sensitive dynamics samplers</b></a><br>
   Sukchul Jeong, and Insoon Yang<br>
   <i>Advances in Neural Information Processing Systems (NeurIPS)</i>, 2026. <strong>(Spotlight)</strong>
 </div></li>
 
 <li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
-  <b>AdaptFlow: State-anchored modulation with flow matching for offline goal-conditioned RL</b><br>
+  <a href="https://openreview.net/forum?id=9H4BX9fISD" target="_blank"><b>AdaptFlow: State-anchored modulation with flow matching for offline goal-conditioned RL</b></a><br>
   Jaeseok Joo, and Insoon Yang<br>
   <i>Advances in Neural Information Processing Systems (NeurIPS)</i>, 2026.
 </div></li>
