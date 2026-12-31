@@ -73,13 +73,13 @@ Research video: <a href="https://arxiv.org/abs/2611.19251" target="_blank">PICR<
 <h3 class="pub-year-h">2027</h3>
 <ul class="pubs">
 <li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
-  <b>Covering behaviors, not latents: D-optimal curricula for zero-shot reinforcement learning</b><br>
+  <a href="https://openreview.net/forum?id=PyekYqorBI" target="_blank"><b>Covering behaviors, not latents: D-optimal curricula for zero-shot reinforcement learning</b></a><br>
   Giho Kim, and Insoon Yang<br>
   <i>International Conference on Learning Representations (ICLR)</i>, 2027.
 </div></li>
 
 <li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
-  <b>Preconditioned sharpness-aware minimization can exploit large perturbation radii</b><br>
+  <a href="https://openreview.net/forum?id=ig2fmG2tGA" target="_blank"><b>Preconditioned sharpness-aware minimization can exploit large perturbation radii</b></a><br>
   Chanwoong Park, and Insoon Yang<br>
   <i>International Conference on Learning Representations (ICLR)</i>, 2027.
 </div></li>
