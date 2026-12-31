@@ -75,7 +75,7 @@ Research video: <a href="https://arxiv.org/abs/2611.19251" target="_blank">PICR<
 <li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
   <a href="https://openreview.net/forum?id=PyekYqorBI" target="_blank"><b>Covering behaviors, not latents: D-optimal curricula for zero-shot reinforcement learning</b></a><br>
   Giho Kim, and Insoon Yang<br>
-  <i>International Conference on Learning Representations (ICLR)</i>, 2027.
+  <i>International Conference on Learning Representations (ICLR)</i>, 2027. [<a href="https://www.youtube.com/watch?v=HCwLeUGA92s" target="_blank">Video</a>]
 </div></li>
 
 <li class="pub c"><span class="pub-tag" title="Conference">C</span><div class="pub-body">
